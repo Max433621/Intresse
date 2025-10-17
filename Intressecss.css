@@ -1,0 +1,168 @@
+ *{
+	margin: 0;
+	padding: 0;
+	
+}
+
+body.home
+{
+	background: url("https://wallpapercave.com/wp/wp3293644.jpg");
+	
+	background-size: cover;
+	background-repeat: no-repeat;
+	min-height: 100vh;
+}
+body.history{
+	
+background-color: #DA291C;
+color: white;
+
+
+}	
+body.players
+{
+background-color: #DA291C;
+}
+
+
+
+img.lineup
+{
+display: block;
+margin: auto;
+
+}
+
+body.trophies
+{
+background-color: #DA291C;
+}
+
+
+
+section 
+{
+	float: right;
+	padding: 0 60px;
+	text-align:center;
+}
+h1.trophies
+{
+	color: white;
+	text-align: center
+	
+
+}
+div.premier
+{
+
+
+margin-top: 275px;
+	
+}
+
+
+h3.trophies
+{
+color: white;
+text-align: center;		
+}
+
+
+
+h3.historia
+{
+text-align: center;
+padding: 0 40px;
+}
+h1 
+{
+text-align: center; 
+font-family: Verdana;
+color: white;
+
+}
+
+
+
+h1.spelare
+{
+color: white;
+font-size: 40px;
+}
+
+.navbar  
+{
+	position: sticky;
+	top: 0;
+	display: flex;
+	justify-content:space-between;
+	align-items: center;
+	background-color: black;
+	padding: 15px 30px;
+	width: 100%;
+	box-sizing: border-box;
+	
+	
+	
+}
+
+.logo 
+{
+	color: white;
+
+}
+
+.navbar a
+
+{
+	text-decoration: none;
+	color: white;
+	font-weight: bold;
+	transition: color 0.3s;
+	
+	
+	
+}
+
+.navbar a:hover,
+.navbar a.active
+{
+	color: #B81414;
+	
+}
+
+.navbar li 
+{
+	float: left; 
+	text-decoration: none;
+	display: flex;
+	margin-left: 35px;
+	font-size: 18px;
+	
+}
+
+.länk
+{
+color: white;
+transition: color 0.3s;
+}
+
+.länk:hover
+{
+	color:black;
+}
+
+
+footer {
+	
+	background-color: black;
+	color: white;
+	position: fixed;
+	padding: 30px;
+	bottom: 0;
+	width: 100%;
+	
+	
+}
+
